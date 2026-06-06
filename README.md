@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://assets.ghostcompiler.in/logo.png" alt="Supervisor Manager Logo" width="180">
+  <img src="https://res.cloudinary.com/djgvfl1tv/image/upload/v1780666791/logo_mqnqn4.png" alt="Cloudflare Pro" width="180">
 </p>
 
 <h1 align="center">Supervisor Manager for Plesk</h1>
@@ -9,28 +9,11 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Plesk-Extension-52A8E8?style=for-the-badge&logo=plesk&logoColor=white" alt="Plesk Extension">
-  <img src="https://img.shields.io/badge/Supervisor-Process%20Manager-0F172A?style=for-the-badge" alt="Supervisor">
-  <img src="https://img.shields.io/badge/PHP-8.1%2B-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
-  <img src="https://img.shields.io/badge/Ubuntu-24.04-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu">
+  <img src="https://img.shields.io/badge/Plesk-Extension-52BBE6?style=for-the-badge&logo=plesk&logoColor=white" alt="Plesk Extension">
+  <img src="https://img.shields.io/badge/Supervisor-Process%20Manager-0F172A?style=for-the-badge" alt="Supervisor Process Manager">
+  <img src="https://img.shields.io/badge/PHP-8.1%2B-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP 8.1+">
   <img src="https://img.shields.io/badge/Live%20Logs-Ready-16A34A?style=for-the-badge" alt="Live Logs">
-  <img src="https://img.shields.io/badge/Domain%20Scoped-Secure-2563EB?style=for-the-badge" alt="Domain Scoped">
-</p>
-
-<p align="center">
-  <a href="https://github.com/ghostcompiler/supervisor-manager/actions/workflows/ci.yml">
-    <img src="https://github.com/ghostcompiler/supervisor-manager/actions/workflows/ci.yml/badge.svg" alt="CI">
-  </a>
-  <a href="https://github.com/ghostcompiler/supervisor-manager/actions/workflows/release.yml">
-    <img src="https://github.com/ghostcompiler/supervisor-manager/actions/workflows/release.yml/badge.svg" alt="Release">
-  </a>
-  <a href="https://github.com/ghostcompiler/supervisor-manager/actions/workflows/package-latest.yml">
-    <img src="https://github.com/ghostcompiler/supervisor-manager/actions/workflows/package-latest.yml/badge.svg" alt="Latest Package">
-  </a>
-  <img src="https://img.shields.io/badge/Creator-Ghost%20Compiler-111827?style=flat-square" alt="Creator">
-  <img src="https://img.shields.io/badge/Status-Production%20Ready-22C55E?style=flat-square" alt="Status">
-  <img src="https://img.shields.io/badge/Access-Admin%20%7C%20Reseller%20%7C%20Customer-blue?style=flat-square" alt="Access">
-  <img src="https://img.shields.io/badge/Config-/etc/supervisor/conf.d-lightgrey?style=flat-square" alt="Config Path">
+  <img src="https://img.shields.io/badge/Built%20By-Ghost%20Compiler-0F172A?style=for-the-badge" alt="Ghost Compiler">
 </p>
 
 ---
@@ -47,7 +30,6 @@ It is built for hosting panels where admins need to run background commands for 
 - **Email:** [hello@ghostcompiler.in](mailto:hello@ghostcompiler.in)
 - **GitHub:** [ghostcompiler/supervisor-manager](https://github.com/ghostcompiler/supervisor-manager)
 - **Profile:** [github.com/ghostcompiler](https://github.com/ghostcompiler)
-- **Logo:** [assets.ghostcompiler.in/logo.png](https://assets.ghostcompiler.in/logo.png)
 
 ## Use Cases
 
@@ -440,3 +422,18 @@ Private project. Update this section before publishing publicly.
 <p align="center">
   Proudly developed by <a href="https://github.com/ghostcompiler">Ghost Compiler</a>.
 </p>
+
+
+## Development Environment
+
+Built using **ServBay**
+
+<p align="left">
+  <img src="https://res.cloudinary.com/djgvfl1tv/image/upload/v1780667063/servbay_edc7jz.png" alt="ServBay" width="120">
+</p>
+
+- Mac M4 Tested
+- macOS Apple Silicon
+- Powered by ServBay
+
+---

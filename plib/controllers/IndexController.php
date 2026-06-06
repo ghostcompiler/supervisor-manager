@@ -12,7 +12,7 @@ class IndexController extends pm_Controller_Action
     const CREATOR_EMAIL = 'hello@ghostcompiler.in';
     const CREATOR_PROFILE = 'https://github.com/ghostcompiler';
     const GITHUB_URL = 'https://github.com/ghostcompiler/supervisor-manager';
-    const LOGO_URL = 'https://assets.ghostcompiler.in/logo.png';
+    const LOGO_URL = 'https://res.cloudinary.com/djgvfl1tv/image/upload/v1780666791/logo_mqnqn4.png';
 
     private $store;
     private $supervisor;
