@@ -422,18 +422,3 @@ Private project. Update this section before publishing publicly.
 <p align="center">
   Proudly developed by <a href="https://github.com/ghostcompiler">Ghost Compiler</a>.
 </p>
-
-
-## Development Environment
-
-Built using **ServBay**
-
-<p align="left">
-  <img src="https://res.cloudinary.com/djgvfl1tv/image/upload/v1780667063/servbay_edc7jz.png" alt="ServBay" width="120">
-</p>
-
-- Mac M4 Tested
-- macOS Apple Silicon
-- Powered by ServBay
-
----
